@@ -2,12 +2,13 @@ import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { IntlProvider, getLocale } from "@/shared/i18n/server";
+import { isMockMode } from "@/shared/api";
 import { DemoBanner } from "@/shared/ui/feedback/demo-banner";
 import { Providers } from "./providers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AlgoPrep",
+  title: isMockMode() ? "[DEMO] AlgoPrep" : "AlgoPrep",
   description: "Nền tảng luyện thuật toán và ôn phỏng vấn kỹ thuật tích hợp AI",
 };
 

@@ -1,7 +1,8 @@
 {
   "common": {
     "appName": "AlgoPrep",
-    "demoBanner": "Demo build: all data is sample data, no real backend connected.",
+    "demoBadge": "DEMO",
+    "demoBanner": "Demo build: all data is sample data, not connected to real data or a backend.",
     "loading": "Loading...",
     "retry": "Retry",
     "error": "Something went wrong",
