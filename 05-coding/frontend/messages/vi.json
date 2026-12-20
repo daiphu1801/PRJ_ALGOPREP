@@ -1,6 +1,7 @@
 {
   "common": {
     "appName": "AlgoPrep",
+    "demoBanner": "Bản demo: toàn bộ dữ liệu là dữ liệu mẫu, chưa kết nối backend thật.",
     "loading": "Đang tải...",
     "retry": "Thử lại",
     "error": "Đã có lỗi xảy ra",
