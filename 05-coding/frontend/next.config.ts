@@ -20,7 +20,9 @@ const nextConfig: NextConfig = {
     ];
   },
   // Self-contained server bundle (.next/standalone) for a small Docker image: `node .next/standalone/server.js`.
-  output: "standalone",
+  // Skipped on Vercel (VERCEL=1 at build time): its own packaging step expects the default output and
+  // fails with a missing next-server.js.nft.json when standalone is on.
+  ...(process.env.VERCEL ? {} : { output: "standalone" as const }),
   // Off by request — the dev-only floating "N" badge (route/build indicator) was mistaken for an
   // app button during UI review. Dev-mode only; never renders in production either way.
   devIndicators: false,
